@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Utility-app/static/css/main.f855e6bc.css",
+    "main.js": "/Utility-app/static/js/main.88870873.js",
+    "static/js/453.cc607e55.chunk.js": "/Utility-app/static/js/453.cc607e55.chunk.js",
+    "index.html": "/Utility-app/index.html",
+    "main.f855e6bc.css.map": "/Utility-app/static/css/main.f855e6bc.css.map",
+    "main.88870873.js.map": "/Utility-app/static/js/main.88870873.js.map",
+    "453.cc607e55.chunk.js.map": "/Utility-app/static/js/453.cc607e55.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.88870873.js"
+  ]
+}
