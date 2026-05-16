@@ -1,6 +1,6 @@
 import React from "react";
 import PropTypes from "prop-types";
-import { Link } from "react-router";
+// import { a } from "react-router";
 
 export default function Navbar(props) {
   const handlered = () => {
@@ -23,9 +23,9 @@ export default function Navbar(props) {
         } bg-${props.style}`}
       >
         <div className="container-fluid">
-          <Link className="navbar-brand" to="/Textarea">
+          <a className="navbar-brand" href="/Textarea">
             {props.title}
-          </Link>
+          </a>
 
           <button
             className="navbar-toggler"
@@ -42,15 +42,15 @@ export default function Navbar(props) {
           <div className="collapse navbar-collapse" id="navbarSupportedContent">
             <ul className="navbar-nav me-auto mb-2 mb-lg-0">
               <li className="nav-item">
-                <Link className="nav-link active" to="/Textarea">
+                <a className="nav-link active" href="/Textarea">
                   Home
-                </Link>
+                </a>
               </li>
 
               <li className="nav-item">
-                <Link className="nav-link" to="/About">
+                <a className="nav-link" href="/About">
                   {props.aboutText}
-                </Link>
+                </a>
               </li>
             </ul>
 

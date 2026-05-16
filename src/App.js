@@ -5,7 +5,7 @@ import Textarea from "./Components/Textarea";
 import Alert from "./Components/Alert";
 import About from "./Components/About";
 
-import { BrowserRouter, Routes, Route } from "react-router";
+// import { BrowserRouter, Routes, Route } from "react-router";
 
 function App() {
   const [mystyle, mystyleset] = useState("primary");
@@ -40,7 +40,35 @@ function App() {
   };
 
   return (
-    <BrowserRouter>
+    // <BrowserRouter>
+    //   <Navbar
+    //     title="TextUtils"
+    //     aboutText="About Us"
+    //     style={mystyle}
+    //     togglecolor={togglecolor}
+    //     btnTxt={btntxt}
+    //   />
+
+    //   <Alert alert={alert} />
+
+    //   <Routes>
+    //     <Route
+    //       path="/Textarea"
+    //       element={
+    //         <Textarea
+    //           textAreaHeading="Enter text for Modifications"
+    //           btnText="Convert To Uppercase"
+    //           style={mystyle}
+    //           togglecolor={togglecolor}
+    //           showalert={showalert}
+    //         />
+    //       }
+    //     />
+
+    //     <Route path="/about" element={<About />} />
+    //   </Routes>
+    // </BrowserRouter>    this will not work in ghh pages
+    <>
       <Navbar
         title="TextUtils"
         aboutText="About Us"
@@ -48,26 +76,15 @@ function App() {
         togglecolor={togglecolor}
         btnTxt={btntxt}
       />
-
       <Alert alert={alert} />
-
-      <Routes>
-        <Route
-          path="/Textarea"
-          element={
-            <Textarea
-              textAreaHeading="Enter text for Modifications"
-              btnText="Convert To Uppercase"
-              style={mystyle}
-              togglecolor={togglecolor}
-              showalert={showalert}
-            />
-          }
-        />
-
-        <Route path="/about" element={<About />} />
-      </Routes>
-    </BrowserRouter>
+      <Textarea
+        textAreaHeading="Enter text for Modifications"
+        btnText="Convert To Uppercase"
+        style={mystyle}
+        togglecolor={togglecolor}
+        showalert={showalert}
+      />
+    </>
   );
 }
 
